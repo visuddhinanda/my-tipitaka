@@ -1,4 +1,8 @@
-# Byte-compiled / optimized / DLL files
+/tmp/
+
+/config.toml
+
+*.egg-info
 __pycache__/
 *.py[codz]
 *$py.class
