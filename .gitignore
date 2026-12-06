@@ -233,3 +233,4 @@ __marimo__/
 /data/progress/
 /data/logs/
 /data/diff/
+/data/tasks/*.err
