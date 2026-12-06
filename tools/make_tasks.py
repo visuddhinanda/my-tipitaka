@@ -512,14 +512,17 @@ def apply_cuts(groups, cuts):
         if not cs:
             out.append((pali, mm, first, title))
             continue
-        pi, mi = 0, 0
-        for para, mj, head in sorted(cs, key=lambda c: c[1]):
+        pi, mi, drift = 0, 0, 0
+        for para, mj0, head in sorted(cs, key=lambda c: c[1]):
             pj = next((k for k, s_ in enumerate(pali) if s_["para"] == para), None)
             h = head.strip()[:10]
-            if not (mj < len(mm) and mm[mj].strip().startswith(h)):
-                # 块序号变了（md 重出后块的拆合有变）：按块开头在组内找唯一的一块
+            mj = mj0 + drift                  # 前面的切点已发现的序号偏移
+            if not (0 <= mj < len(mm) and mm[mj].strip().startswith(h)):
+                # 块序号变了（md 重出后块的拆合有变）：按块开头在组内找，取离（校正后）原序号最近的
                 hits = [j for j in range(mi + 1, len(mm)) if mm[j].strip().startswith(head.strip())]
-                mj = min(hits, key=lambda j: abs(j - mj)) if hits else -1   # 取离原序号最近的
+                mj = min(hits, key=lambda j: abs(j - mj)) if hits else -1
+                if mj >= 0:
+                    drift = mj - mj0
             if pj is None or mj < 0 or pj <= pi or mj <= mi:
                 sys.exit(f"切点无效：组 {pali[0]['para']} 的 {para}/{mj}「{head[:20]}」")
             out.append((pali[pi:pj], mm[mi:mj], first and pi == 0, title))
@@ -709,9 +712,12 @@ PAREN_NOTE_BOOKS = {"08_jataka_06", "08_jataka_07"}
 PAREN_MIN = 40
 
 
-def paren_notes(blocks, notes):
-    """长括号说明 → 占位符 ⟦nK⟧，内容进 notes。整行的括号块挂到前一个正文块末尾。"""
+def paren_notes(blocks, notes, keep=()):
+    """长括号说明 → 占位符 ⟦nK⟧，内容进 notes。整行的括号块挂到前一个正文块末尾。
+    keep：括号内容开头（去空白后前 30 字）在清单里的不转——那是巴利原文的译文，留在正文对齐。"""
     nid = 100000                       # 与 anchor_notes 的编号错开
+    kept = {re.sub(r"\s+", "", k)[:30] for k in keep}
+    is_kept = lambda inner: re.sub(r"\s+", "", inner)[:30] in kept
     whole = re.compile(r"^\s*\((.+)\)\s*။?\s*$", re.S)
     prev = None
     texts = [b for b in blocks if b[0] == "text"]
@@ -728,6 +734,9 @@ def paren_notes(blocks, notes):
                     d += {"(": 1, ")": -1}.get(ch, 0)
                     if d == 0:
                         head = "\n".join(x[1] for x in texts[i:j]) + ("\n" if j > i else "") + t[:q]
+                        if is_kept(head.strip()[1:]):
+                            done = None
+                            break
                         nid += 1
                         notes[f"n{nid}"] = re.sub(r"\s*\n\s*", " ", head.strip()[1:].strip())
                         prev[1] = prev[1].rstrip() + f"⟦n{nid}⟧"
@@ -736,12 +745,12 @@ def paren_notes(blocks, notes):
                         texts[j][1] = re.sub(r"^\s*။?\s*", "", t[q + 1:])
                         done = True
                         break
-                if done:
+                if done or done is None:
                     break
             if done:
                 continue            # 配平那段剩下的正文留给后面的循环照常处理
         m = whole.match(b[1])
-        if m and prev is not None and _balanced(m.group(1)):
+        if m and prev is not None and _balanced(m.group(1)) and not is_kept(m.group(1)):
             nid += 1
             notes[f"n{nid}"] = m.group(1).strip()
             prev[1] = prev[1].rstrip() + f"⟦n{nid}⟧"
@@ -756,7 +765,7 @@ def paren_notes(blocks, notes):
                     if d == 0:
                         break
                     e += 1
-                if d == 0 and e - p - 1 >= PAREN_MIN:
+                if d == 0 and e - p - 1 >= PAREN_MIN and not is_kept(t[p + 1:e]):
                     nid += 1
                     notes[f"n{nid}"] = t[p + 1:e].strip()
                     out.append(f"⟦n{nid}⟧")
@@ -826,7 +835,8 @@ def main(a):
     if a.story or any(b[0] == "note" and b[1].strip() == NOTE_HEAD for b in blocks):
         blocks = join_pages(blocks)
     if os.path.basename(a.md)[:-3] in PAREN_NOTE_BOOKS:
-        paren_notes(blocks, notes)
+        kf = os.path.join(os.path.dirname(a.cuts or a.out), os.path.basename(a.md)[:-3] + "-parenkeep.json")
+        paren_notes(blocks, notes, json.load(open(kf)) if os.path.exists(kf) else ())
     if a.story:
         books = []
         for pp, cc in zip(a.paras.split(","), a.cst.split(",")):
