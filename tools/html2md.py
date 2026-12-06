@@ -32,9 +32,23 @@ BLOCK_RE = re.compile(r'<p\b[^>]*class="([^"]*)"[^>]*>(.*?)</p>'
 PARA_SPAN_RE = re.compile(r'<span class="paragraph">([^<]*)</span>')
 LEVEL = {'h1': 1, 'h2': 2, 'h3': 3, 'h4': 4}
 
+# 「注记体」源书（清净道论等）：没有 <span class="paragraph">，段号写在正文块首
+# 「[页]† N။」（[页] 是巴利本页码，N 是 CST 段号）；分页符是 `---`；每页末
+# `<hr/>` 之后、以 <p class="unident_bold">မှတ်ချက်</p> 开头的一节是本页脚注。
+NOTE_HEAD = 'မှတ်ချက်'
+LEAD_NUM_RE = re.compile(r'^\s*(?:\[[၀-၉]+[\])]†?\s*)?([၀-၉][၀-၉ဝ]*)†?\s*[။၊]')
+# 注记体书里段号从哪个标题之后开始认（之前是序言，其编号不是段号）
+CS_START = {'08_visuddhimagga_01': 'ဝိသုဒ္ဓိမဂ်-မြန်မာပြန်'}
+SUP_RE = re.compile(r'<sup>(?:<b>)?([၀-၉]*)(?:</b>)?</sup>')
+LEAD_MAX_JUMP = 20
+# 段号按章重新起算的注记体书（走 make_tasks --seq）：块首数字一律当段号
+CS_FREE = {'08_visuddhimagga_00'}      # 块首数字比当前段号大出这么多以上就不当段号（列表号、偈号）
+
 
 def my2int(s):
     s = s.strip()
+    if s and s[0] in MY:            # 段号里字母 ဝ 误作数字 ၀（「၃၀ဝ။」）
+        s = s.replace('ဝ', '၀')
     if s and all(c in MY for c in s):
         return int(''.join(str(MY.index(c)) for c in s))
     return None
@@ -59,7 +73,9 @@ def parse_html(path):
     cs_para 为该块所属的段号；书首标题区（第一个段标之前）为 None。
     """
     s = io.open(path, encoding='utf-8').read()
-    body = s[s.find('<body>') + 6:s.rfind('</body>')]
+    # 有的源文件没有 <body>（清净道论、法句注、本生注等）：整份都是正文
+    i, j = s.find('<body>'), s.rfind('</body>')
+    body = s[i + 6 if i >= 0 else 0:j if j >= 0 else len(s)]
 
     # 先把块级元素与裸的 `--` 分页符按出现顺序切出来
     events = []
@@ -69,22 +85,45 @@ def parse_html(path):
         else:
             tag, cls, inner = 'p', m.group(1), m.group(2)
         events.append((m.start(), tag, cls, inner))
-    for m in re.finditer(r'^--$', body, re.M):
+    for m in re.finditer(r'^---?$', body, re.M):
         events.append((m.start(), 'page', '', ''))
     events.sort(key=lambda e: e[0])
 
+    noted = 'class="paragraph"' not in body and f'>{NOTE_HEAD}</p>' in body
+    start = CS_START.get(pathlib.Path(path).stem)
+    free = pathlib.Path(path).stem in CS_FREE
+    counting = noted and start is None
+    in_notes = False
     blocks = []
     cur = None      # 当前 cs_para
     seq = []        # 已见段号，用于只修破坏单调性的点
     fixes = []
     for _, tag, cls, inner in events:
         if tag == 'page':
+            in_notes = False
             blocks.append(('page', '', cur))
             continue
         if tag in LEVEL:
+            if noted and not counting and strip_tags(inner).strip() == start:
+                counting = True
             blocks.append((tag, strip_tags(inner), cur))
             continue
         # <p>
+        if noted:
+            # 正文注号 <sup><b>N</b></sup> 记成 ⁽N⁾，make_tasks 据此锚定注记
+            text = strip_tags(SUP_RE.sub(lambda m: f'⁽{m.group(1)}⁾' if m.group(1) else '', inner))
+            if text.strip() == NOTE_HEAD:
+                in_notes = True
+            if in_notes:
+                blocks.append(('footnote', text, cur))
+                continue
+            m = LEAD_NUM_RE.match(text) if counting else None
+            n = my2int(m.group(1)) if m else None
+            if n is not None and (free and n != cur or cur is None or cur < n <= cur + LEAD_MAX_JUMP):
+                seq.append(n)
+                cur = n
+            blocks.append(('text', text, cur))
+            continue
         sp = PARA_SPAN_RE.search(inner)
         if sp:
             n = my2int(sp.group(1))

@@ -1,6 +1,7 @@
 /tmp/
 
 /config.toml
+/llm.yaml
 
 *.egg-info
 __pycache__/
@@ -221,3 +222,14 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .dsh-home/
+
+# 大体积的流水线产物不入库（可由工具重出；切点 *-cuts.json 与 side 清单入库）
+/md/*.md
+!/md/01_vinaya_01.md
+/data/wikipali/
+/data/tasks/*.jsonl
+/data/align-llm/*-align.jsonl
+/data/aligned/
+/data/progress/
+/data/logs/
+/data/diff/

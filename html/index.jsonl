@@ -1,60 +1,60 @@
-{"filename": "01_vinaya_01.html", "book": 213, "para_end": 18}
-{"filename": "01_vinaya_02.html", "book": 214, "para_end": 18}
-{"filename": "01_vinaya_03.html", "book": 215, "para_end": 18}
-{"filename": "01_vinaya_04.html", "book": 216, "para_end": 18}
-{"filename": "01_vinaya_05.html", "book": 217, "para_end": 18}
-{"filename": "02_digha_01.html", "book": 1, "para_end": 18}
-{"filename": "02_digha_02.html", "book": 1, "para_end": 18}
-{"filename": "02_digha_03.html", "book": 1, "para_end": 18}
-{"filename": "03_majjhima_01.html", "book": 1, "para_end": 18}
-{"filename": "03_majjhima_02.html", "book": 1, "para_end": 18}
-{"filename": "03_majjhima_03.html", "book": 1, "para_end": 18}
-{"filename": "04_sanyutta_01.html", "book": 1, "para_end": 18}
-{"filename": "04_sanyutta_02.html", "book": 1, "para_end": 18}
-{"filename": "04_sanyutta_03.html", "book": 1, "para_end": 18}
-{"filename": "04_sanyutta_04.html", "book": 1, "para_end": 18}
-{"filename": "04_sanyutta_05.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_01.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_02.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_03.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_04.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_05.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_06.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_07.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_08.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_09.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_10.html", "book": 1, "para_end": 18}
-{"filename": "05_anguttara_11.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_01.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_02.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_03.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_04.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_05.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_06.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_07.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_08.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_09.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_10.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_11.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_12.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_13.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_18.html", "book": 1, "para_end": 18}
-{"filename": "06_khuddaka_19.html", "book": 1, "para_end": 18}
-{"filename": "07_abhidhamma_01.html", "book": 1, "para_end": 18}
-{"filename": "07_abhidhamma_02.html", "book": 1, "para_end": 18}
-{"filename": "07_abhidhamma_03.html", "book": 1, "para_end": 18}
-{"filename": "07_abhidhamma_05.html", "book": 1, "para_end": 18}
-{"filename": "08_dhammapada_01.html", "book": 1, "para_end": 18}
-{"filename": "08_dhammapada_02.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_01.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_02.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_03.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_04.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_05.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_06.html", "book": 1, "para_end": 18}
-{"filename": "08_jataka_07.html", "book": 1, "para_end": 18}
-{"filename": "08_visuddhimagga_00.html", "book": 1, "para_end": 18}
-{"filename": "08_visuddhimagga_01.html", "book": 1, "para_end": 18}
-{"filename": "08_visuddhimagga_02.html", "book": 1, "para_end": 18}
-{"filename": "08_visuddhimagga_03.html", "book": 1, "para_end": 18}
-{"filename": "08_visuddhimagga_04.html", "book": 1, "para_end": 18}
+{"filename": "01_vinaya_01.html", "book": 213, "books": [213], "pali_book_id": "mula_vi_01", "name_mm": "ပါရာဇိကဏ်", "link": "paragraph", "html_paras": 662, "db_paras": 659, "status": "已经上传"}
+{"filename": "01_vinaya_02.html", "book": 214, "books": [214], "pali_book_id": "mula_vi_02", "name_mm": "ပါစိတ်", "link": "paragraph", "html_paras": 1242, "db_paras": 1240, "status": "已经上传"}
+{"filename": "01_vinaya_03.html", "book": 215, "books": [215], "pali_book_id": "mula_vi_03", "name_mm": "မဟာဝါ", "link": "paragraph", "html_paras": 477, "db_paras": 477, "status": "已经上传"}
+{"filename": "01_vinaya_04.html", "book": 216, "books": [216], "pali_book_id": "mula_vi_04", "name_mm": "စူဠဝါ", "link": "paragraph", "html_paras": 458, "db_paras": 458, "status": "已经上传"}
+{"filename": "01_vinaya_05.html", "book": 217, "books": [217], "pali_book_id": "mula_vi_05", "name_mm": "ပရိဝါ", "link": "paragraph", "html_paras": 501, "db_paras": 501, "status": "已经上传"}
+{"filename": "02_digha_01.html", "book": 93, "books": [93], "pali_book_id": "mula_di_01", "name_mm": "သီလက္ခန်", "link": "paragraph", "html_paras": 559, "db_paras": 559, "status": "已经上传"}
+{"filename": "02_digha_02.html", "book": 94, "books": [94], "pali_book_id": "mula_di_02", "name_mm": "သုတ်မဟာဝါ", "link": "paragraph", "html_paras": 441, "db_paras": 441, "status": "已经上传"}
+{"filename": "02_digha_03.html", "book": 95, "books": [95], "pali_book_id": "mula_di_03", "name_mm": "ပါထိက", "link": "paragraph", "html_paras": 360, "db_paras": 360, "status": "已经上传"}
+{"filename": "03_majjhima_01.html", "book": 164, "books": [164], "pali_book_id": "mula_ma_01", "name_mm": "မူလပဏ္ဏာသ", "link": "paragraph", "html_paras": 513, "db_paras": 513, "status": "已经上传"}
+{"filename": "03_majjhima_02.html", "book": 165, "books": [165], "pali_book_id": "mula_ma_02", "name_mm": "မဇ္ဈိမပဏ္ဏာသ", "link": "paragraph", "html_paras": 486, "db_paras": 486, "status": "已经上传"}
+{"filename": "03_majjhima_03.html", "book": 166, "books": [166], "pali_book_id": "mula_ma_03", "name_mm": "ဥပရိပဏ္ဏာသ", "link": "paragraph", "html_paras": 463, "db_paras": 463, "status": "已经上传"}
+{"filename": "04_sanyutta_01.html", "book": 167, "books": [167], "pali_book_id": "mula_sa_01", "name_mm": "သဂါထာဝဂ္ဂသံယုတ်", "link": "paragraph", "html_paras": 271, "db_paras": 271, "status": "已经上传"}
+{"filename": "04_sanyutta_02.html", "book": 168, "books": [168], "pali_book_id": "mula_sa_02", "name_mm": "နိဒါနဝဂ္ဂသံယုတ်", "link": "paragraph", "html_paras": 246, "db_paras": 245, "status": "已经上传"}
+{"filename": "04_sanyutta_03.html", "book": 169, "books": [169], "pali_book_id": "mula_sa_03", "name_mm": "ခန္ဓဝဂ္ဂသံယုတ်", "link": "paragraph", "html_paras": 384, "db_paras": 383, "status": "已经上传"}
+{"filename": "04_sanyutta_04.html", "book": 170, "books": [170], "pali_book_id": "mula_sa_04", "name_mm": "သဠာယတနဝဂ္ဂသံယုတ်", "link": "paragraph", "html_paras": 377, "db_paras": 377, "status": "已经上传"}
+{"filename": "04_sanyutta_05.html", "book": 171, "books": [171], "pali_book_id": "mula_sa_05", "name_mm": "မဟာဝဂ္ဂသံယုတ်", "link": "paragraph", "html_paras": 642, "db_paras": 642, "status": "已经上传"}
+{"filename": "05_anguttara_01.html", "book": 84, "books": [84], "pali_book_id": "mula_an_01", "name_mm": "ဧကကနိပါတ်", "link": "paragraph", "html_paras": 367, "db_paras": 367, "status": "已经上传"}
+{"filename": "05_anguttara_02.html", "book": 85, "books": [85], "pali_book_id": "mula_an_02", "name_mm": "ဒုကနိပါတ်", "link": "paragraph", "html_paras": 198, "db_paras": 198, "status": "已经上传"}
+{"filename": "05_anguttara_03.html", "book": 86, "books": [86], "pali_book_id": "mula_an_03", "name_mm": "တိကနိပါတ်", "link": "paragraph", "html_paras": 161, "db_paras": 161, "status": "已经上传"}
+{"filename": "05_anguttara_04.html", "book": 87, "books": [87], "pali_book_id": "mula_an_04", "name_mm": "စတုက္ကနိပါတ်", "link": "paragraph", "html_paras": 279, "db_paras": 279, "status": "已经上传"}
+{"filename": "05_anguttara_05.html", "book": 88, "books": [88], "pali_book_id": "mula_an_05", "name_mm": "ပဉ္စကနိပါတ်", "link": "paragraph", "html_paras": 277, "db_paras": 277, "status": "已经上传"}
+{"filename": "05_anguttara_06.html", "book": 89, "books": [89], "pali_book_id": "mula_an_06", "name_mm": "ဆက္ကနိပါတ်", "link": "paragraph", "html_paras": 128, "db_paras": 128, "status": "已经上传"}
+{"filename": "05_anguttara_07.html", "book": 90, "books": [90], "pali_book_id": "mula_an_07", "name_mm": "သတ္တကနိပါတ်", "link": "paragraph", "html_paras": 104, "db_paras": 104, "status": "已经上传"}
+{"filename": "05_anguttara_08.html", "book": 91, "books": [91], "pali_book_id": "mula_an_08", "name_mm": "အဋ္ဌကနိပါတ်", "link": "paragraph", "html_paras": 99, "db_paras": 99, "status": "已经上传"}
+{"filename": "05_anguttara_09.html", "book": 92, "books": [92], "pali_book_id": "mula_an_09", "name_mm": "နဝကနိပါတ်", "link": "paragraph", "html_paras": 86, "db_paras": 86, "status": "已经上传"}
+{"filename": "05_anguttara_10.html", "book": 82, "books": [82], "pali_book_id": "mula_an_10", "name_mm": "ဒသကနိပါတ်", "link": "paragraph", "html_paras": 218, "db_paras": 218, "status": "已经上传"}
+{"filename": "05_anguttara_11.html", "book": 83, "books": [83], "pali_book_id": "mula_an_11", "name_mm": "ဧကာဒသကနိပါတ်", "link": "paragraph", "html_paras": 48, "db_paras": 48, "status": "已经上传"}
+{"filename": "06_khuddaka_01.html", "book": 154, "books": [154], "pali_book_id": "mula_ku_01", "name_mm": "ခုဒ္ဒကပါဌ", "link": "paragraph", "html_paras": null, "db_paras": 18, "status": "已经上传"}
+{"filename": "06_khuddaka_02.html", "book": 156, "books": [156], "pali_book_id": "mula_ku_02", "name_mm": "ဓမ္မပဒ", "link": "paragraph", "html_paras": 424, "db_paras": 424, "status": "已经上传"}
+{"filename": "06_khuddaka_03.html", "book": 157, "books": [157], "pali_book_id": "mula_ku_03", "name_mm": "ဥဒါန်း", "link": "paragraph", "html_paras": 80, "db_paras": 80, "status": "已经上传"}
+{"filename": "06_khuddaka_04.html", "book": 158, "books": [158], "pali_book_id": "mula_ku_04", "name_mm": "ဣတိဝုတ်", "link": "paragraph", "html_paras": 112, "db_paras": 112, "status": "已经上传"}
+{"filename": "06_khuddaka_05.html", "book": 159, "books": [159], "pali_book_id": "mula_ku_05", "name_mm": "သုတ္တနိပါတ်", "link": "paragraph", "html_paras": 1154, "db_paras": 1154, "status": "已经上传"}
+{"filename": "06_khuddaka_06.html", "book": 160, "books": [160], "pali_book_id": "mula_ku_06", "name_mm": "ဝိမာနဝတ္ထု", "link": "paragraph", "html_paras": 987, "db_paras": 986, "status": "已经上传"}
+{"filename": "06_khuddaka_07.html", "book": 161, "books": [161], "pali_book_id": "mula_ku_07", "name_mm": "ပေတဝတ္ထု", "link": "paragraph", "html_paras": 779, "db_paras": 779, "status": "已经上传"}
+{"filename": "06_khuddaka_08.html", "book": 162, "books": [162], "pali_book_id": "mula_ku_08", "name_mm": "ထေရဂါထာ", "link": "paragraph", "html_paras": 1263, "db_paras": 1288, "status": "已经上传"}
+{"filename": "06_khuddaka_09.html", "book": 163, "books": [163], "pali_book_id": "mula_ku_09", "name_mm": "ထေရီဂါထာ", "link": "paragraph", "html_paras": 514, "db_paras": 524, "status": "已经上传"}
+{"filename": "06_khuddaka_10.html", "book": 143, "books": [143], "pali_book_id": "mula_ku_10", "name_mm": "အပဒါန် (ပ) [ထေရ]", "link": "paragraph", "html_paras": 4418, "db_paras": 4418, "status": "已经上传"}
+{"filename": "06_khuddaka_11.html", "book": 144, "books": [144], "pali_book_id": "mula_ku_11", "name_mm": "အပဒါန် (ဒု) [ထေရ+ထေရီ]", "link": "paragraph", "html_paras": 3402, "db_paras": 3402, "status": "已经上传"}
+{"filename": "06_khuddaka_12.html", "book": 145, "books": [145], "pali_book_id": "mula_ku_12", "name_mm": "ဗုဒ္ဓဝံသ", "link": "paragraph", "html_paras": 1066, "db_paras": 1066, "status": "已经上传"}
+{"filename": "06_khuddaka_13.html", "book": 146, "books": [146], "pali_book_id": "mula_ku_13", "name_mm": "စရိယာပိဋက", "link": "paragraph", "html_paras": 355, "db_paras": 355, "status": "已经上传"}
+{"filename": "06_khuddaka_18.html", "book": 151, "books": [151], "pali_book_id": "mula_ku_18", "name_mm": "ပဋိသမ္ဘိဒါမဂ်", "link": "paragraph", "html_paras": 405, "db_paras": 404, "status": "已经上传"}
+{"filename": "06_khuddaka_19.html", "book": 152, "books": [152], "pali_book_id": "mula_ku_19", "name_mm": "မိလိန္ဒပဉှာ", "link": "paragraph", "html_paras": 275, "db_paras": 259, "status": "已经上传"}
+{"filename": "07_abhidhamma_01.html", "book": 73, "books": [73], "pali_book_id": "mula_bi_01", "name_mm": "ဓမ္မသင်္ဂဏီ", "link": "paragraph", "html_paras": 1618, "db_paras": 1616, "status": "已经上传"}
+{"filename": "07_abhidhamma_02.html", "book": 74, "books": [74], "pali_book_id": "mula_bi_02", "name_mm": "ဝိဘင်း", "link": "paragraph", "html_paras": 1240, "db_paras": 997, "status": "已经上传"}
+{"filename": "07_abhidhamma_03.html", "book": 76, "books": [76], "pali_book_id": "mula_bi_04", "name_mm": "ပုဂ္ဂလပညတ်", "link": "paragraph", "html_paras": 371, "db_paras": 208, "status": "已经上传"}
+{"filename": "07_abhidhamma_05.html", "book": 77, "books": [77], "pali_book_id": "mula_bi_05", "name_mm": "ကထာဝတ္ထု", "link": "paragraph", "html_paras": 946, "db_paras": 917, "status": "已经上传"}
+{"filename": "08_dhammapada_01.html", "book": 122, "books": [122], "pali_book_id": "attha_ku_02_01", "name_mm": "ဓမ္မပဒအဋ္ဌကထာ-ပ", "link": "page", "html_paras": null, "db_paras": 115, "status": "已经上传"}
+{"filename": "08_dhammapada_02.html", "book": 122, "books": [122], "pali_book_id": "attha_ku_02_02", "name_mm": "ဓမ္မပဒအဋ္ဌကထာ-ဒု", "link": "page", "html_paras": null, "db_paras": 309, "status": "已经上传"}
+{"filename": "08_jataka_01.html", "book": 110, "books": [110], "pali_book_id": "attha_ku_zat_01", "name_mm": "ဇာတကအဋ္ဌကထာ-ပ", "link": "page", "html_paras": null, "db_paras": 150, "status": "已经上传"}
+{"filename": "08_jataka_02.html", "book": 111, "books": [111], "pali_book_id": "attha_ku_zat_02", "name_mm": "ဇာတကအဋ္ဌကထာ-ဒု", "link": "page", "html_paras": null, "db_paras": 351, "status": "已经上传"}
+{"filename": "08_jataka_03.html", "book": 112, "books": [112], "pali_book_id": "attha_ku_zat_03", "name_mm": "ဇာတကအဋ္ဌကထာ-တ", "link": "page", "html_paras": null, "db_paras": 839, "status": "已经上传"}
+{"filename": "08_jataka_04.html", "book": 113, "books": [113], "pali_book_id": "attha_ku_zat_04", "name_mm": "ဇာတကအဋ္ဌကထာ-စ", "link": "page", "html_paras": null, "db_paras": 1218, "status": "已经上传"}
+{"filename": "08_jataka_05.html", "book": 113, "books": [113, 114], "pali_book_id": "attha_ku_zat_05", "name_mm": "ဇာတကအဋ္ဌကထာ-ပဉ္စ", "link": "page", "html_paras": null, "db_paras": 1592, "status": "已经上传"}
+{"filename": "08_jataka_06.html", "book": 115, "books": [115], "pali_book_id": "attha_ku_zat_06", "name_mm": "ဇာတကအဋ္ဌကထာ-ဆ", "link": "page", "html_paras": null, "db_paras": 774, "status": "正在对齐"}
+{"filename": "08_jataka_07.html", "book": 117, "books": [117], "pali_book_id": "attha_ku_zat_07", "name_mm": "ဇာတကအဋ္ဌကထာ-သတ္တ", "link": "page", "html_paras": null, "db_paras": 1511, "status": "已经上传"}
+{"filename": "08_visuddhimagga_00.html", "book": 68, "books": [68], "pali_book_id": null, "name_mm": "ဝိသုဒ္ဓိမဂ် နိဒါန်း", "link": null, "html_paras": null, "db_paras": 980, "status": "已经上传", "note": "因缘谈：缅译正文对应巴利书 68 Visuddhimagga nidānakathā（68:2–981），前面的译者序巴利无"}
+{"filename": "08_visuddhimagga_01.html", "book": 64, "books": [64], "pali_book_id": "annya_bi_01", "name_mm": "ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-ပ", "link": "paragraph", "html_paras": null, "db_paras": 101, "status": "已经上传"}
+{"filename": "08_visuddhimagga_02.html", "book": 64, "books": [64], "pali_book_id": "annya_bi_01", "name_mm": "ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-ဒု", "link": "paragraph", "html_paras": null, "db_paras": 263, "status": "已经上传"}
+{"filename": "08_visuddhimagga_03.html", "book": 65, "books": [65], "pali_book_id": "annya_bi_02", "name_mm": "ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-တ", "link": "paragraph", "html_paras": null, "db_paras": 205, "status": "已经上传"}
+{"filename": "08_visuddhimagga_04.html", "book": 65, "books": [65], "pali_book_id": "annya_bi_02", "name_mm": "ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-စ", "link": "paragraph", "html_paras": null, "db_paras": 327, "status": "已经上传"}

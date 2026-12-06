@@ -61,7 +61,7 @@
 | 53 | `08_jataka_05` | ဇာတကအဋ္ဌကထာ-ပဉ္စ | `attha_ku_zat_05` | page | — | 1592 | **113,114** | Jātaka-aṭṭhakathā(Catuttho bhāgo) | Jātaka-aṭṭhakathā(Pañcamo bhāgo 16) + Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21) |
 | 54 | `08_jataka_06` | ဇာတကအဋ္ဌကထာ-ဆ | `attha_ku_zat_06` | page | — | 774 | **115** | Jātaka-aṭṭhakathā(Chaṭṭho bhāgo) |
 | 55 | `08_jataka_07` | ဇာတကအဋ္ဌကထာ-သတ္တ | `attha_ku_zat_07` | page | — | 1511 | **117** | Jātaka-aṭṭhakathā(Sattamo bhāgo) |
-| 56 | `08_visuddhimagga_00` | ဝိသုဒ္ဓိမဂ် နိဒါန်း | `—` | — | — | — | **—** | — |
+| 56 | `08_visuddhimagga_00` | ဝိသုဒ္ဓိမဂ် နိဒါန်း | `—` | — | — | 980 | **68** | Visuddhimagga nidānakathā |
 | 57 | `08_visuddhimagga_01` | ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-ပ | `annya_bi_01` | paragraph | — | 101 | **64** | Visuddhimaggo(Paṭhamo bhāgo) |
 | 58 | `08_visuddhimagga_02` | ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-ဒု | `annya_bi_01` | paragraph | — | 263 | **64** | Visuddhimaggo(Paṭhamo bhāgo) |
 | 59 | `08_visuddhimagga_03` | ဝိသုဒ္ဓိမဂ် မြန်မာပြန်-တ | `annya_bi_02` | paragraph | — | 205 | **65** | Visuddhimaggo(Dutiyo bhāgo) |
