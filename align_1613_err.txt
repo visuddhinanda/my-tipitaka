@@ -1,1 +1,0 @@
-segments: 26 total n: 35
